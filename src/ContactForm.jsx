@@ -1,3 +1,6 @@
+import React, {useState} from 'react';
+
+
 function Form(){
     
     const [FormData, setFormData] = useState({
@@ -8,12 +11,13 @@ function Form(){
 });
 
 function handleChange(event){
+    console.log(event);
     const{name,value} = event.target;
 
     setFormData((prevData)=> ({
         ...prevData,
     [name]:value,
-    })  
+    }  )
 
 )
 }
