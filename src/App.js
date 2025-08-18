@@ -1,10 +1,14 @@
 import logo from './logo.svg';
 import './App.css';
 import ContactForm from "./ContactForm"
+import Check from './Check';
+
+
 function App() {
   return (
-    <div className="App">
+    <div>
       <ContactForm/>
+      <Check/>
     </div>
   );
 }

@@ -1,9 +1,9 @@
 import React, {useState} from 'react';
 
 
-function Form(){
+function ContactForm(){
     
-    const [FormData, setFormData] = useState({
+    const [formData, setFormData] = useState({
     name:"",
     email:"",
     subject:"",
@@ -11,6 +11,7 @@ function Form(){
 });
 
 function handleChange(event){
+    event.preventDefault();
     console.log(event);
     const{name,value} = event.target;
 
@@ -26,27 +27,28 @@ function handleChange(event){
     return(
 
         <form action="">
+            <h3>First name</h3>
             <input type="text"
             name="name"
-            value={FormData.name}
+            value={formData.name}
             onChange={handleChange}
             />
-
+            <h3> Email adrress</h3>
             <input type="text"
             name="email"
-            value={FormData.email}
+            value={formData.email}
             onChange={handleChange}
             />
-
+            <h3>Subject</h3>
             <input type="text"
             name="subject"
-            value={FormData.subject}
+            value={formData.subject}
             onChange={handleChange}
             />
-
+            <h3> Message </h3>
             <input type="text"
             name="message"
-            value={FormData.message}
+            value={formData.message}
             onChange={handleChange}
             />
 
@@ -55,4 +57,4 @@ function handleChange(event){
     )
 }
 
-export default Form
+export default ContactForm
